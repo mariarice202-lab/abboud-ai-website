@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #030312, #0a0a1a);
+    color: #00E6FF;
+}
+header {
+    padding: 1rem;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #9B5CFF;
+    text-align: center;
+}
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+    padding: 2rem;
+}
+.card {
+    background: rgba(0,0,0,0.5);
+    border-radius: 15px;
+    padding: 1rem;
+    box-shadow: 0 0 15px #9B5CFF;
+    text-align: center;
+    font-weight: bold;
+}
